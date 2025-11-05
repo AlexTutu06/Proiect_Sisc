@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>FORMULAR FEEDBACK</title>
+    <link rel="stylesheet" href="rock.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <h1 id="titlu"> <i class="fa-solid fa-snowflake"></i> FORMULAR FEEDBACK <i class="fa-solid fa-snowflake"></i> <br> Christmas UNPLUGGED</h1>
+    <br>
+    <div class="casute">
+        <form action="http://localhost:3000/feedback" method="POST">
+        <label for="nume"> <i class="fa-regular fa-circle-user"></i> Nume*</label><br>
+        <input class="but" type="text" id="nume" name="nume"><br>
+        <br>
+        <label for="prenume"> <i class="fa-regular fa-user"></i>Prenume*</label><br>
+        <input class="but" type="text" id="prenume" name="prenume"><br>
+        <br>
+        <label for="email"> <i class="fa-regular fa-envelope"></i>Email*</label><br>
+        <input class="but" type="text" id="email" name="email"><br>
+        <br>
+        
+        <label for="nota"> <i class="fa-regular fa-star"></i>Notă de la 1 la 10</label><br>
+        <select class="but" id="nota" name="nota">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            </select>
+
+            <br><br>
+            <label for="trupe"> <i class="fa-solid fa-music"></i> Ce trupe ați dori să vină data viitoare?</label><br>
+            <input class="but" type="text" id="trupe" name="trupe"><br>
+            <br>
+            <label for="pozitiv"> <i class="fa-regular fa-thumbs-up"></i>Ce v-a plăcut la eveniment?</label><br>
+            <input class="but" type="text" id="pozitiv" name="pozitiv"><br>
+            <br>
+            <label for="negativ"> <i class="fa-regular fa-thumbs-down"></i>Ce nu v-a plăcut la eveniment?</label><br>
+            <input class="but" type="text" id="negativ" name="negativ"><br>
+            <br>
+            <label for="sugestii"> <i class="fa-regular fa-comment"></i>Sugestii</label><br>
+            <input class="but" type="text" id="sugestii" name="sugestii"><br>
+            <br>
+            <button id="butonas">Trimite</button>
+            </form>
+    </div>
+
+
+</body>
+
+</html>
