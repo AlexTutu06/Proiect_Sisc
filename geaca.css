@@ -1,0 +1,204 @@
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+  line-height: 1.6;
+  background-color: #F4E7D0;
+  color: #2F3A2E;
+}
+
+#LOGO {
+
+
+  width: 380px;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+
+}
+
+header {
+  background-color: #781C1B;
+  color: #FFFFFF;
+  padding: 16px 0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin-top: 12px;
+
+}
+
+
+nav a {
+  color: #F4E7D0;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #CDA16A;
+
+}
+
+
+section {
+  padding: 32px;
+}
+
+
+.galerie img {
+  width: 200px;
+  margin: 10px;
+}
+
+
+footer {
+  text-align: center;
+  background-color: rgb(71, 1, 1);
+  ;
+  color: white;
+  padding: 1rem;
+}
+
+#fonduri {
+  line-height: 30px;
+  color: #78211e;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+h2 {
+  margin-left: 30px;
+  color: #A03531;
+  border-left: 6px solid #CDA16A;
+  padding-left: 10px;
+
+}
+
+.parteneri {
+  margin-left: 40px;
+
+}
+
+#echipa {
+  background-image: url(./assets/BradNR\ \(2\).png);
+  background-size: contain;
+  background-position: left bottom;
+  background-color: #CDA16A;
+  background-repeat: no-repeat;
+  padding: 40px 20px;
+}
+
+.membri {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.membru {
+  background-color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 180px;
+  border-top: 4px solid #CDA16A;
+  transition: transform 0, 3s ease;
+
+}
+
+.membru:hover {
+  transform: scale(1.05);
+}
+
+.membru h3 {
+  color: #781C1B;
+}
+
+.galerie img {
+  width: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #CDA16A;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+}
+
+.galerie img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+
+}
+
+
+
+input,
+textarea {
+  padding: 8px;
+  border: 1px solid #CDA16A;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+
+button {
+  background-color: #781C1B;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0, 2s ease;
+  width: 120px;
+  margin: 10px auto 0 auto;
+}
+
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 60%;
+  margin: 0 auto;
+}
+
+label {
+  font-weight: bold;
+  color: #781C1B;
+}
+
+button:hover {
+  background-color: #781C1B;
+  transform: scale(1.05);
+}
+
+
+footer {
+  text-align: center;
+  background-color: #781C1B;
+  color: #F4E7D0;
+  padding: 16px;
+  margin-top: 32px;
+  font-size: 14px;
+}
